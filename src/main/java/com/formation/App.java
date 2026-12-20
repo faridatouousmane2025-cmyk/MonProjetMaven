@@ -11,3 +11,5 @@ public class App
         System.out.println( "Hello World!" );
     }
 }
+
+// Test declenchement automatique Jenkins Poll SCM
